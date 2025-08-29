@@ -1,0 +1,110 @@
+/* Navbar */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 60;
+  background: linear-gradient(90deg, rgba(79,70,229,0.95), rgba(6,182,212,0.90));
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(2,6,23,0.45);
+}
+
+/* Inner wrapper */
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Logo (Portfolio text) */
+.logo {
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.logo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #312e81, #0e7490); /* darker glow */
+  transition: width 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+.logo:hover {
+  color: #0e7490; /* dark teal */
+  transform: translateY(-2px);
+}
+
+.logo:hover::after {
+  width: 100%;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  opacity: 0.95;
+  padding: 8px 10px;
+  border-radius: 8px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* underline glow on hover */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #312e81, #0e7490); /* darker gradient */
+  transition: width 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+.nav-links a:hover {
+  color: #0e7490; /* deep teal */
+  transform: translateY(-3px) scale(1.05);
+  background: rgba(10, 2, 19, 0.6); /* darker hover bg */
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Special button style */
+.btn-outline-small {
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-small:hover {
+  background: linear-gradient(90deg, #1b0ceb, #13aae6); /* indigo to dark cyan */
+  color: #e0f2fe; /* very light teal text */
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(14, 116, 144, 0.6);
+}
